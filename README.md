@@ -1,31 +1,26 @@
+## Hi, I'm Yashwanth 👋
 
-# 💫 About Me:
-I'm currently working on UI/UX development for AR, VR, PC applications<br>I'm looking to collaborate on Full Stack Development <br>I'm looking for help with Full Stack Development<br>I'm currently learning MERN, AWS<br>Ask me about JS, React, NodeJs, Trading, AWS<br>Fun fact I am a Trader come Cricketer
+I'm an M.Tech student in Computer Science at **IISc Bangalore** (GATE 2026 CS, All India Rank 85), after four years as a software engineer. I work on systems: memory isolation, GPU kernels, CPU scheduling and caches. I care about measuring things properly.
 
+🌐 **Portfolio:** [yashwanthms369.github.io/Portfolio](https://yashwanthms369.github.io/Portfolio/) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/yash-ms) &nbsp;·&nbsp; ✉️ yashwanth.ms.369@gmail.com
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-ms) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/yashwanth9481) 
+### What I built at IISc (Fall 2026)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=YashwanthMS369&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=YashwanthMS369&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YashwanthMS369&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+| Project | What it does | Result |
+|---|---|---|
+| **mpk-kv-guard** (Computer Systems Security) | Gives each user of a single llama.cpp inference server their own Intel MPK protection key, so a memory bug in one user's request can't read another user's KV cache or corrupt the model. ERIM-style call gates, per-user heap, seccomp-BPF hardening. | 5/5 injected attacks blocked by the CPU, 74 ns per user switch (147× cheaper than `mprotect`), no decode slowdown |
+| **Grouped GEMM on GPU** (HPCA) | Five CUDA versions of a grouped matrix multiply with fused bias + ReLU: coalescing, shared-memory and register tiling, kernel fusion, one grouped launch. Every step explained with Nsight counters. | Up to 27.4× faster than the baseline on an RTX 2080 Ti |
+| **SMT co-scheduling** (HPCA) | Classifies 10 unknown jobs with `perf` counters, measures all 45 pairs on SMT sibling threads with `perf_event_open`, then searches all 945 pairings. | Schedule score 1.555/2.0, beating the "memory with compute" rule (1.503) |
+| [**Hawkeye in ChampSim**](https://github.com/YashwanthMS369/ChampSim-Hawkeye) (HPCA) | Hawkeye cache replacement (ISCA 2016): OPTgen, a PC-based predictor and RRIP aging as unit-tested modules, evaluated against LRU on SPEC CPU2006 traces. | |
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=YashwanthMS369&theme=dracula&no-frame=true&no-bg=false&margin-w=4)
+### Before IISc
+- **SDE (Consultant), Kaaya Tech, Inc.** (2024–2025): AR/VR training apps in Unity and C#
+- **UI/UX Developer, Kaaya Virtualization Tech (HoloWorld)** (2022–2024): AR/VR/PC interfaces and React frontends
+- **SDET, Kaaya Virtualization Tech (HoloWorld)** (2021–2022): HoloSuit hardware and AR/VR app testing
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### Tools I use
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=YashwanthMS369&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Also: x86-64 assembly, Intel MPK, seccomp-BPF, `perf`, Nsight Compute and Systems, ChampSim.
 
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
-
----
-[![](https://visitcount.itsvg.in/api?id=YashwanthMS369&icon=1&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Fun fact: trader come cricketer 🏏
